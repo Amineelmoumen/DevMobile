@@ -1,0 +1,18 @@
+# Android
+.gradle/
+local.properties
+*.iml
+/build
+.idea/
+
+# Laravel
+/vendor
+/node_modules
+.env
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db

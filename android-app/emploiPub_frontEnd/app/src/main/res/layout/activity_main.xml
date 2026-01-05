@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:gravity="center"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <Button
+        android:id="@+id/btnRegister"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="S'inscrire"/>
+
+    <Button
+        android:id="@+id/btnLogin"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Se connecter"
+        android:layout_marginTop="20dp"/>
+
+    <Button
+        android:id="@+id/btnOffres"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Voir les offres"
+        android:layout_marginTop="20dp"/>
+
+    <Button
+        android:id="@+id/btnFavorites"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Mes favoris"
+        android:layout_marginTop="20dp"/>
+
+    <Button
+        android:id="@+id/btnNotifications"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Notifications"
+        android:layout_marginTop="20dp"/>
+
+    <Button
+        android:id="@+id/btnCandidatures"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Mes candidatures"
+        android:layout_marginTop="20dp"/>
+</LinearLayout>
